@@ -1,1 +1,1 @@
-Ovo je lokalno spremljena datoteka koja će nadamo se otići i na github
+Ovo je lokalno spremljena datoteka koja će nadamo se otići i na g
